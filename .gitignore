@@ -1,0 +1,54 @@
+# Python cache files
+_pycache_/
+*.py[cod]
+*$py.class
+*.so
+
+# Django migrations (ignore for all apps)
+/migrations/
+!*/migrations/_init_.py
+
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Static and media files (uncomment if needed)
+# /static/
+# /media/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
